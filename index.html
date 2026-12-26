@@ -13,7 +13,9 @@
 <meta property="og:description" content="7+ years since 2019. 70+ live projects. C#, ASP.NET Core, Angular and SQL Server. Based in Mohali, India. Remote worldwide.">
 <meta property="og:url" content="https://avi-dotnet.github.io/">
 <meta property="og:site_name" content="Avi.dev">
+<meta property="og:image" content="https://avi-dotnet.github.io/images/abhishek-portrait.jpg">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://avi-dotnet.github.io/images/abhishek-portrait.jpg">
 <meta name="twitter:title" content="Abhishek Rana — Full Stack .NET &amp; AI Developer">
 <meta name="twitter:description" content="7+ years since 2019. 70+ live projects. C#, ASP.NET Core, Angular and SQL Server. Remote worldwide.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23171512' stroke='%23e07b2a' stroke-width='6'/%3E%3Ctext x='50' y='62' font-size='34' font-family='Arial,sans-serif' font-weight='bold' fill='%23e07b2a' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
@@ -96,8 +98,9 @@ h1{font-size:clamp(2.7rem,7.2vw,5.4rem);font-weight:900;margin-bottom:22px}
 .chip{border:1px solid var(--line2);background:var(--bg2);border-radius:999px;padding:8px 16px;font-size:.86rem;font-weight:600;color:var(--muted)}
 .chip strong{color:var(--accent2)}
 .avatar-box{text-align:center}
-.avatar{width:min(300px,72vw);aspect-ratio:1;margin:0 auto;border-radius:50%;border:5px solid var(--accent);background:radial-gradient(circle at 35% 30%,#3a2c1e,#221e19 68%);display:flex;align-items:center;justify-content:center;box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 14px rgba(224,123,42,.08)}
-.avatar span{font-size:clamp(4.2rem,10vw,6.4rem);font-weight:900;letter-spacing:.02em;color:var(--accent)}
+.avatar{width:min(300px,72vw);aspect-ratio:1;margin:0 auto;border-radius:50%;border:5px solid var(--accent);object-fit:cover;object-position:center 22%;display:block;box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 14px rgba(224,123,42,.08)}
+.about-grid{display:grid;grid-template-columns:240px 1fr;gap:44px;align-items:start}
+.about-photo{width:240px;max-width:70vw;aspect-ratio:1;border-radius:50%;border:4px solid var(--accent);object-fit:cover;object-position:center 22%;display:block;box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 0 10px rgba(224,123,42,.08)}
 .avatar-name{margin-top:22px;font-size:1.25rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
 .avatar-role{color:var(--accent2);font-weight:600;font-size:.95rem}
 .avatar-loc{color:var(--dim);font-size:.9rem;margin-top:4px}
@@ -189,7 +192,8 @@ footer{border-top:1px solid var(--line2);padding:36px 0;background:var(--bg2)}
 .wa-float:hover{transform:scale(1.07)}
 .wa-float svg{width:32px;height:32px;fill:#fff}
 @media(max-width:960px){
-  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-grid,.contact-grid,.about-grid{grid-template-columns:1fr}
+  .about-photo{margin:0 auto}
   .grid-3,.grid-4,.process-grid{grid-template-columns:1fr 1fr}
   .skills-list,.why-points{grid-template-columns:1fr}
   .nav-links{display:none}
@@ -246,7 +250,7 @@ footer{border-top:1px solid var(--line2);padding:36px 0;background:var(--bg2)}
         </div>
       </div>
       <div class="avatar-box">
-        <div class="avatar" role="img" aria-label="AR monogram for Abhishek Rana"><span>AR</span></div>
+        <img class="avatar" src="images/abhishek-portrait.jpg" alt="Professional portrait of Abhishek Rana in a black blazer and white shirt" width="800" height="800">
         <p class="avatar-name">Abhishek Rana</p>
         <p class="avatar-role">Full Stack .NET &amp; AI Developer</p>
         <p class="avatar-loc">Mohali, India · Remote Worldwide</p>
@@ -259,10 +263,13 @@ footer{border-top:1px solid var(--line2);padding:36px 0;background:var(--bg2)}
     <div class="wrap">
       <p class="eyebrow">About Me</p>
       <h2>Experience you can <span class="accent">build on</span></h2>
-      <div class="about-copy" style="max-width:860px">
+      <div class="about-grid">
+        <img class="about-photo" src="images/abhishek-portrait.jpg" alt="Abhishek Rana, Full Stack .NET and AI Developer" width="800" height="800" loading="lazy">
+        <div class="about-copy">
         <p>I am a Senior Software Engineer with <strong>7+ years of hands-on experience in .NET development since 2019</strong>. I have worked with three organisations across government and private sector projects, and I have delivered <strong>70+ live projects</strong> used by real users every day.</p>
         <p>My core strength is the Microsoft stack — <strong>C#, ASP.NET, ASP.NET Core, Web APIs, MVC, Entity Framework and SQL Server</strong> — combined with Angular on the frontend. I also work with modern AI tools every day, which helps me deliver faster, test more thoroughly and ship clean, well-tested code.</p>
         <p>I am based in Mohali, India, and I work <strong>100% remotely</strong> with clients across time zones. Clear communication, honest timelines and dependable delivery are the foundation of every project I take on.</p>
+        </div>
       </div>
     </div>
   </section>
